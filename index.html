@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VERU - Donde la visión se convierte en patrimonio</title>
+<meta name="description" content="VERU es una herramienta de seguimiento de portafolio para inversores LATAM. Organiza tus acciones y ETFs, multi-divisa, proyecciones de crecimiento.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #050709;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    position: relative;
+  }
+  .glow1 {
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(74, 222, 128, 0.18), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .glow2 {
+    position: absolute;
+    bottom: 200px;
+    right: -100px;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(74, 222, 128, 0.12), transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+    position: relative;
+    z-index: 1;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .logo-square {
+    width: 40px;
+    height: 40px;
+    background: #4ade80;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #050709;
+    font-size: 22px;
+    font-weight: 500;
+  }
+  .logo-text {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 4px;
+  }
+  nav {
+    display: flex;
+    gap: 24px;
+  }
+  nav a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: #4ade80; }
+  .hero {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  .hero-logo {
+    width: 100px;
+    height: 100px;
+    background: #4ade80;
+    border-radius: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #050709;
+    font-size: 50px;
+    font-weight: 500;
+    margin-bottom: 32px;
+    position: relative;
+  }
+  .hero-logo::before, .hero-logo::after {
+    content: '';
+    position: absolute;
+    border: 1px solid #4ade80;
+    border-radius: 28px;
+  }
+  .hero-logo::before {
+    inset: -10px;
+    opacity: 0.25;
+  }
+  .hero-logo::after {
+    inset: -22px;
+    border-radius: 32px;
+    opacity: 0.12;
+  }
+  h1 {
+    font-size: 56px;
+    font-weight: 500;
+    letter-spacing: 10px;
+    margin-bottom: 16px;
+  }
+  .slogan {
+    color: #4ade80;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  .subslogan {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 80px;
+    position: relative;
+    z-index: 1;
+  }
+  .feature {
+    background: rgba(255, 255, 255, 0.04);
+    border: 0.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 24px;
+  }
+  .feature-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(74, 222, 128, 0.15);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+  }
+  .feature h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+  .feature p {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .cta {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 1;
+  }
+  .badge {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(74, 222, 128, 0.1);
+    border: 0.5px solid rgba(74, 222, 128, 0.3);
+    border-radius: 20px;
+    color: #4ade80;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  footer {
+    border-top: 0.5px solid rgba(255, 255, 255, 0.08);
+    padding-top: 32px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  footer p {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  footer a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+  }
+  footer a:hover { color: #4ade80; }
+  @media (max-width: 600px) {
+    h1 { font-size: 36px; letter-spacing: 6px; }
+    .hero-logo { width: 80px; height: 80px; font-size: 40px; }
+    nav { gap: 16px; }
+    nav a { font-size: 12px; }
+    .container { padding: 40px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="glow1"></div>
+<div class="glow2"></div>
+
+<div class="container">
+  <header>
+    <div class="logo">
+      <div class="logo-square">V</div>
+      <span class="logo-text">VERU</span>
+    </div>
+    <nav>
+      <a href="privacy.html">Privacidad</a>
+      <a href="terms.html">Términos</a>
+      <a href="mailto:verusupport@gmail.com">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-logo">V</div>
+    <h1>VERU</h1>
+    <p class="slogan">Donde la visión se convierte en patrimonio</p>
+    <p class="subslogan">Herramienta de seguimiento de portafolio para inversores LATAM. Organiza tus acciones y ETFs, en la moneda que prefieras.</p>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="6" width="18" height="14" rx="2" stroke="#4ade80" stroke-width="1.6"/>
+          <path d="M3 10 L21 10" stroke="#4ade80" stroke-width="1.6"/>
+        </svg>
+      </div>
+      <h3>Acciones y ETFs</h3>
+      <p>Organiza y visualiza tu portafolio de inversiones de forma clara y simple.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke="#4ade80" stroke-width="1.6"/>
+          <path d="M3 12 L21 12 M12 3 C15 7 15 17 12 21 M12 3 C9 7 9 17 12 21" stroke="#4ade80" stroke-width="1.6" fill="none"/>
+        </svg>
+      </div>
+      <h3>Multi-divisa LATAM</h3>
+      <p>USD, CLP, MXN, ARS, BRL, EUR. Tu portafolio en la moneda que prefieras.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M3 17 L9 11 L13 15 L21 7" stroke="#4ade80" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M14 7 L21 7 L21 14" stroke="#4ade80" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Proyecciones</h3>
+      <p>Simula tu crecimiento futuro con calculadoras de interés compuesto y aportes mensuales.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <span class="badge">Próximamente en Google Play</span>
+  </section>
+
+  <footer>
+    <p>© 2026 VERU. Todos los derechos reservados.</p>
+    <p>Herramienta de seguimiento de inversiones. No es asesoría ni servicio financiero.</p>
+    <div style="margin-top: 16px;">
+      <a href="privacy.html">Política de Privacidad</a>
+      <a href="terms.html">Términos y Condiciones</a>
+      <a href="mailto:verusupport@gmail.com">Contacto</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
