@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade - VERU</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #050709; color: #fff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; min-height: 100vh; }
+  .container { max-width: 760px; margin: 0 auto; padding: 60px 24px; }
+  header { margin-bottom: 48px; padding-bottom: 24px; border-bottom: 0.5px solid rgba(255, 255, 255, 0.1); }
+  .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .logo a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+  .logo-square { width: 36px; height: 36px; background: #4ade80; border-radius: 9px; display: flex; align-items: center; justify-content: center; color: #050709; font-size: 20px; font-weight: 500; }
+  .logo-text { font-size: 14px; font-weight: 500; letter-spacing: 4px; }
+  h1 { font-size: 32px; font-weight: 500; margin-bottom: 8px; }
+  .updated { color: rgba(255, 255, 255, 0.5); font-size: 13px; }
+  h2 { font-size: 18px; font-weight: 500; color: #4ade80; margin: 32px 0 12px; }
+  p { color: rgba(255, 255, 255, 0.85); font-size: 15px; margin-bottom: 16px; }
+  ul { color: rgba(255, 255, 255, 0.85); font-size: 15px; margin: 0 0 16px 24px; }
+  ul li { margin-bottom: 6px; }
+  strong { color: #fff; }
+  a { color: #4ade80; }
+  .lang-switch { text-align: right; margin-bottom: 16px; }
+  .lang-switch a { color: rgba(255, 255, 255, 0.5); text-decoration: none; font-size: 13px; margin-left: 16px; }
+  .lang-switch a:hover { color: #4ade80; }
+  footer { margin-top: 60px; padding-top: 24px; border-top: 0.5px solid rgba(255, 255, 255, 0.1); text-align: center; color: rgba(255, 255, 255, 0.4); font-size: 12px; }
+  footer a { color: rgba(255, 255, 255, 0.7); text-decoration: none; margin: 0 12px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="lang-switch">
+    <a href="privacy.html">Español</a>
+    <a href="privacy-en.html">English</a>
+    <a href="privacy-pt.html">Português</a>
+  </div>
+
+  <header>
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-square">V</div>
+        <span class="logo-text">VERU</span>
+      </a>
+    </div>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 3 de maio de 2026</p>
+  </header>
+
+  <p>Esta Política de Privacidade descreve como o VERU ("o aplicativo", "nós") trata as informações quando você usa nosso aplicativo móvel de acompanhamento de portfólio.</p>
+
+  <h2>1. Informações que coletamos</h2>
+  <p>O VERU foi projetado com a privacidade como prioridade. <strong>NÃO coletamos informações pessoais identificáveis</strong> dos usuários. O aplicativo funciona da seguinte forma:</p>
+  <ul>
+    <li><strong>Dados do portfólio:</strong> Os ativos, quantidades e preços que você insere são salvos apenas no armazenamento local do seu dispositivo (AsyncStorage). Esses dados nunca saem do seu telefone.</li>
+    <li><strong>Preferências:</strong> Idioma, moeda e tema selecionados são salvos localmente.</li>
+    <li><strong>Dados de mercado:</strong> Os preços de ações e ETFs são obtidos em tempo real através da Yahoo Finance API (serviço público gratuito). Nenhuma informação pessoal é associada a essas consultas.</li>
+  </ul>
+
+  <h2>2. Informações que NÃO coletamos</h2>
+  <ul>
+    <li>Não exigimos registro nem conta de usuário.</li>
+    <li>Não coletamos nomes, e-mails, números de telefone ou outros dados pessoais.</li>
+    <li>Não acessamos seus contatos, localização, fotos ou arquivos.</li>
+    <li>Não usamos cookies de rastreamento nem analytics de terceiros.</li>
+    <li>Não compartilhamos nem vendemos informações a terceiros.</li>
+  </ul>
+
+  <h2>3. Serviços de terceiros</h2>
+  <p>O VERU utiliza os seguintes serviços externos exclusivamente para obter dados públicos de mercado:</p>
+  <ul>
+    <li><strong>Yahoo Finance API:</strong> para obter preços de ações e ETFs em tempo real.</li>
+    <li><strong>API de taxas de câmbio:</strong> para conversão entre moedas.</li>
+  </ul>
+  <p>Essas APIs não recebem informações pessoais, apenas o ticker ou código de moeda consultado.</p>
+
+  <h2>4. Armazenamento local</h2>
+  <p>Todas as suas informações (portfólio, preferências, configurações) são armazenadas exclusivamente no seu dispositivo através do sistema AsyncStorage do React Native. Se você desinstalar o aplicativo, todos os seus dados são excluídos permanentemente.</p>
+
+  <h2>5. Segurança</h2>
+  <p>Embora seus dados não saiam do seu dispositivo, recomendamos manter seu sistema operacional atualizado e usar bloqueio de tela para proteger informações sensíveis.</p>
+
+  <h2>6. Crianças</h2>
+  <p>O VERU não é destinado a menores de 13 anos. Não coletamos intencionalmente informações de menores de idade.</p>
+
+  <h2>7. Alterações nesta política</h2>
+  <p>Podemos atualizar esta Política de Privacidade ocasionalmente. A data de "Última atualização" no topo refletirá quaisquer alterações. Recomendamos revisá-la periodicamente.</p>
+
+  <h2>8. Aviso importante</h2>
+  <p><strong>O VERU é uma ferramenta de acompanhamento, não é aconselhamento nem serviço financeiro.</strong> Não tomamos decisões de investimento por você, nem executamos transações. O aplicativo apenas permite que você organize e visualize seu portfólio. As decisões de investimento são sua responsabilidade pessoal.</p>
+
+  <h2>9. Contato</h2>
+  <p>Se você tiver dúvidas sobre esta Política de Privacidade, pode nos contatar em:</p>
+  <p><a href="mailto:verusupport@gmail.com">verusupport@gmail.com</a></p>
+
+  <footer>
+    <p>© 2026 VERU. Todos os direitos reservados.</p>
+    <div style="margin-top: 12px;">
+      <a href="index.html">Início</a>
+      <a href="terms-pt.html">Termos</a>
+      <a href="mailto:verusupport@gmail.com">Contato</a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
