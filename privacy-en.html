@@ -8,24 +8,24 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { background: #050709; color: #fff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; min-height: 100vh; }
   .container { max-width: 760px; margin: 0 auto; padding: 60px 24px; }
-  header { margin-bottom: 48px; padding-bottom: 24px; border-bottom: 0.5px solid rgba(255, 255, 255, 0.1); }
+  header { margin-bottom: 48px; padding-bottom: 24px; border-bottom: 0.5px solid rgba(255,255,255,0.1); }
   .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
   .logo a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
   .logo-square { width: 36px; height: 36px; background: #4ade80; border-radius: 9px; display: flex; align-items: center; justify-content: center; color: #050709; font-size: 20px; font-weight: 500; }
   .logo-text { font-size: 14px; font-weight: 500; letter-spacing: 4px; }
   h1 { font-size: 32px; font-weight: 500; margin-bottom: 8px; }
-  .updated { color: rgba(255, 255, 255, 0.5); font-size: 13px; }
+  .updated { color: rgba(255,255,255,0.5); font-size: 13px; }
   h2 { font-size: 18px; font-weight: 500; color: #4ade80; margin: 32px 0 12px; }
-  p { color: rgba(255, 255, 255, 0.85); font-size: 15px; margin-bottom: 16px; }
-  ul { color: rgba(255, 255, 255, 0.85); font-size: 15px; margin: 0 0 16px 24px; }
+  p { color: rgba(255,255,255,0.85); font-size: 15px; margin-bottom: 16px; }
+  ul { color: rgba(255,255,255,0.85); font-size: 15px; margin: 0 0 16px 24px; }
   ul li { margin-bottom: 6px; }
   strong { color: #fff; }
   a { color: #4ade80; }
   .lang-switch { text-align: right; margin-bottom: 16px; }
-  .lang-switch a { color: rgba(255, 255, 255, 0.5); text-decoration: none; font-size: 13px; margin-left: 16px; }
+  .lang-switch a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; margin-left: 16px; }
   .lang-switch a:hover { color: #4ade80; }
-  footer { margin-top: 60px; padding-top: 24px; border-top: 0.5px solid rgba(255, 255, 255, 0.1); text-align: center; color: rgba(255, 255, 255, 0.4); font-size: 12px; }
-  footer a { color: rgba(255, 255, 255, 0.7); text-decoration: none; margin: 0 12px; }
+  footer { margin-top: 60px; padding-top: 24px; border-top: 0.5px solid rgba(255,255,255,0.1); text-align: center; color: rgba(255,255,255,0.4); font-size: 12px; }
+  footer a { color: rgba(255,255,255,0.7); text-decoration: none; margin: 0 12px; }
 </style>
 </head>
 <body>
@@ -35,7 +35,6 @@
     <a href="privacy-en.html">English</a>
     <a href="privacy-pt.html">Português</a>
   </div>
-
   <header>
     <div class="logo">
       <a href="index.html">
@@ -44,53 +43,109 @@
       </a>
     </div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: May 3, 2026</p>
+    <p class="updated">Last updated: May 22, 2026</p>
   </header>
 
   <p>This Privacy Policy describes how VERU ("the application", "we") handles information when you use our portfolio tracking mobile application.</p>
 
   <h2>1. Information we collect</h2>
-  <p>VERU is designed with privacy as a priority. <strong>We DO NOT collect personally identifiable information</strong> from users. The application works as follows:</p>
+  <p>VERU collects only the information strictly necessary to operate the service:</p>
   <ul>
-    <li><strong>Portfolio data:</strong> Assets, quantities and prices you enter are stored only in your device's local storage (AsyncStorage). This data never leaves your phone.</li>
-    <li><strong>Preferences:</strong> Selected language, currency and theme are stored locally.</li>
-    <li><strong>Market data:</strong> Stock and ETF prices are obtained in real time from the Yahoo Finance API (free public service). No personal information is associated with these queries.</li>
+    <li><strong>User email:</strong> When creating an account, we collect your email address to identify your account and sync your data across devices.</li>
+    <li><strong>Password:</strong> Managed exclusively by Firebase Authentication (Google). VERU never has access to your password in plain text.</li>
+    <li><strong>Portfolio data:</strong> Asset tickers, quantities, purchase dates and values. Synced to the cloud to allow access from multiple devices.</li>
+    <li><strong>Watchlist:</strong> The tickers you add to your watchlist.</li>
+    <li><strong>Price alerts:</strong> Alerts configured by you (ticker, target price, condition).</li>
+    <li><strong>Premium subscription status:</strong> Managed through RevenueCat. Includes active plan type and renewal dates.</li>
+    <li><strong>Anonymous device ID:</strong> Used by RevenueCat to manage subscriptions.</li>
+    <li><strong>Local preferences:</strong> Language, currency and visual theme, stored on your device.</li>
   </ul>
 
   <h2>2. Information we do NOT collect</h2>
   <ul>
-    <li>We do not require registration or user account.</li>
-    <li>We do not collect names, emails, phone numbers or other personal data.</li>
-    <li>We do not access your contacts, location, photos or files.</li>
-    <li>We do not use tracking cookies or third-party analytics.</li>
-    <li>We do not share or sell information to third parties.</li>
+    <li>We do <strong>NOT</strong> store credit or debit card information.</li>
+    <li>We do <strong>NOT</strong> process payments directly. All payments are handled by Google Play Store (Android) or Apple App Store (iOS).</li>
+    <li>We do <strong>NOT</strong> have access to banking or financial data of any kind.</li>
+    <li>We do <strong>NOT</strong> access your contacts, location, photos or files.</li>
+    <li>We do <strong>NOT</strong> use tracking cookies or behavioral analytics.</li>
+    <li>We do <strong>NOT</strong> sell or share your information with third parties for commercial or advertising purposes.</li>
+    <li>We do <strong>NOT</strong> train artificial intelligence models with user data.</li>
   </ul>
 
-  <h2>3. Third-party services</h2>
-  <p>VERU uses the following external services exclusively to obtain public market data:</p>
+  <h2>3. How we use your information</h2>
   <ul>
-    <li><strong>Yahoo Finance API:</strong> to obtain real-time stock and ETF prices.</li>
-    <li><strong>Exchange rate API:</strong> for currency conversion.</li>
+    <li><strong>Cross-device sync:</strong> Your data is synchronized across your devices via Firebase Firestore.</li>
+    <li><strong>Account management:</strong> Your email is used to identify your account and for technical support if you request it.</li>
+    <li><strong>Premium subscription management:</strong> Subscription status is verified through RevenueCat to enable corresponding features.</li>
+    <li><strong>Price alert notifications:</strong> Your configured price alerts are used to send you notifications when the condition you set is met.</li>
+    <li>We do <strong>NOT</strong> use your information for targeted advertising, profiling or any purpose other than those described above.</li>
   </ul>
-  <p>These APIs do not receive personal information, only the queried ticker or currency code.</p>
 
-  <h2>4. Local storage</h2>
-  <p>All your information (portfolio, preferences, settings) is stored exclusively on your device through React Native's AsyncStorage system. If you uninstall the application, all your data is permanently deleted.</p>
+  <h2>4. Data storage and transfer</h2>
+  <p>Your data is stored in the following systems:</p>
+  <ul>
+    <li><strong>Google Cloud Platform / Firebase (United States):</strong> Primary storage for account data, portfolio, watchlist and alerts via Firebase Authentication and Firestore.</li>
+    <li><strong>RevenueCat (United States):</strong> Premium subscription status management.</li>
+    <li><strong>Local device storage:</strong> Local copy of your data for offline access.</li>
+  </ul>
+  <p>All data is transmitted with <strong>HTTPS encryption</strong> in transit and encrypted at rest on Firebase servers. By using VERU, you consent to the international transfer of data to the United States under Google Cloud and RevenueCat security policies.</p>
 
-  <h2>5. Security</h2>
-  <p>Although your data does not leave your device, we recommend keeping your operating system updated and using screen lock to protect sensitive information.</p>
+  <h2>5. Third-party services</h2>
+  <p>VERU uses the following external services:</p>
+  <ul>
+    <li><strong>Firebase (Google):</strong> Authentication and cloud database. <a href="https://firebase.google.com/support/privacy" target="_blank">View privacy policy →</a></li>
+    <li><strong>RevenueCat:</strong> Premium subscription management. <a href="https://www.revenuecat.com/privacy" target="_blank">View privacy policy →</a></li>
+    <li><strong>Google Play Store:</strong> Distribution and payment processing on Android. <a href="https://policies.google.com/privacy" target="_blank">View privacy policy →</a></li>
+    <li><strong>Apple App Store:</strong> Distribution and payments on iOS (when applicable). <a href="https://www.apple.com/legal/privacy/" target="_blank">View privacy policy →</a></li>
+    <li><strong>Yahoo Finance:</strong> Public stock and ETF price data. We do not share user information with this service.</li>
+    <li><strong>Finnhub:</strong> Company financial news. We do not share user information with this service.</li>
+    <li><strong>EAS / Expo Application Services:</strong> Mobile application build and distribution.</li>
+  </ul>
 
-  <h2>6. Children</h2>
-  <p>VERU is not directed to children under 13. We do not intentionally collect information from minors.</p>
+  <h2>6. Subscriptions and payments</h2>
+  <p>VERU offers optional Premium plans with additional features.</p>
+  <ul>
+    <li>Payments are processed exclusively by <strong>Google Play Store</strong> or <strong>Apple App Store</strong>. VERU never stores or accesses your payment information.</li>
+    <li>Subscription status is managed through <strong>RevenueCat</strong>.</li>
+    <li>Subscriptions automatically renew for the chosen period until you cancel.</li>
+    <li>You can cancel at any time directly from Google Play Store or App Store.</li>
+  </ul>
 
-  <h2>7. Changes to this policy</h2>
-  <p>We may update this Privacy Policy occasionally. The "Last updated" date at the top will reflect any changes. We recommend reviewing it periodically.</p>
+  <h2>7. User rights</h2>
+  <p>As a VERU user you have the right to:</p>
+  <ul>
+    <li><strong>Access:</strong> Request a copy of the data we store about you.</li>
+    <li><strong>Deletion:</strong> Request complete deletion of your account and data.</li>
+    <li><strong>Portability:</strong> Export your portfolio data in a readable format.</li>
+    <li><strong>Rectification:</strong> Correct incorrect information in your account.</li>
+    <li><strong>Withdrawal of consent:</strong> You can stop using VERU and request deletion of your data at any time.</li>
+    <li><strong>Subscription cancellation:</strong> At any time from the corresponding app store.</li>
+  </ul>
+  <p>We respond to all requests within a maximum of <strong>30 days</strong>. To exercise these rights, write to us at <a href="mailto:verusupport@gmail.com">verusupport@gmail.com</a>.</p>
 
-  <h2>8. Important disclaimer</h2>
-  <p><strong>VERU is a tracking tool, not financial advice or service.</strong> We do not make investment decisions for you, nor execute transactions. The application only allows you to organize and visualize your portfolio. Investment decisions are your personal responsibility.</p>
+  <h2>8. Account deletion</h2>
+  <p>You can request deletion of your account and data in two ways:</p>
+  <ul>
+    <li>Directly from the option within the application.</li>
+    <li>By email to <a href="mailto:verusupport@gmail.com">verusupport@gmail.com</a> indicating your registered email address.</li>
+  </ul>
+  <p>We process deletion requests within a maximum of 30 days, after which your account and all your data will be removed from our servers.</p>
+  <p><strong>Important:</strong> Deleting your VERU account does <strong>NOT automatically cancel</strong> an active Premium subscription. You must cancel the subscription separately in Google Play Store or App Store to avoid future charges.</p>
 
-  <h2>9. Contact</h2>
-  <p>If you have questions about this Privacy Policy, you can contact us at:</p>
+  <h2>9. Security</h2>
+  <p>We implement HTTPS encryption for all communications, encryption at rest in Firebase, and secure authentication managed by Google. We also recommend keeping your device updated and using screen lock.</p>
+
+  <h2>10. Minors</h2>
+  <p>VERU is not directed to children under 13. We do not intentionally collect information from minors. If we detect that we have collected data from a minor, we will delete it immediately.</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>We may update this Privacy Policy to reflect changes in the application or applicable law. The "Last updated" date will reflect any changes. For significant changes, we will notify users through the application.</p>
+
+  <h2>12. Financial disclaimer</h2>
+  <p><strong>VERU is a tracking tool, not financial advice or a financial service.</strong> We do not make investment decisions for you, nor execute transactions. Investment decisions are your personal responsibility.</p>
+
+  <h2>13. Contact</h2>
+  <p>If you have questions about this Privacy Policy or wish to exercise your rights, contact us at:</p>
   <p><a href="mailto:verusupport@gmail.com">verusupport@gmail.com</a></p>
 
   <footer>
